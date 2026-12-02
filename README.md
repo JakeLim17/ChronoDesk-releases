@@ -76,11 +76,13 @@ AI 창 위 **⊞**로 대화 2~4개를 나란히 띄워 여러 작업 공간을 
 - 병렬 작업 공간: 상태 한눈에 보기, 같은 파일 경고, 합치기 전 검토·충돌 예상
 - 미리 보기: 웹(기기 크기·확대·콘솔), iOS 시뮬레이터 화면, AI가 직접 조작
 - 연결이 끊겨도 저절로 다시 연결(Mac이 잠자기에서 깨어나면 바로)
+- Slack 연동(빌드 45부터, 기본 꺼짐): 본인 Slack 의 봇 DM 으로 할 일을 보내면 이 컴퓨터의 ChronoDesk 가 처리하고 스레드로 진행·허용 요청·끝 보고를 알려 줌. 설정 → 「Slack 연동」에서 본인 Slack 앱을 만들어 연결
 - 한국어·English 화면, 테마 4개
 
 ## 개인정보와 약관
 
 - ChronoDesk에는 자체 서버가 없고, 사용 기록을 밖으로 보내지 않습니다. 새 버전 확인만 이 저장소(GitHub)에 묻습니다(설정에서 끌 수 있음).
+- Slack 연동은 기본으로 꺼져 있고, 켜기 전에는 Slack 과 아무것도 주고받지 않습니다. 켜면 본인이 만든 Slack 앱과만 통신합니다: 보낸 할 일, 진행 상황, 허용 요청, 끝 요약, 바뀐 파일 이름이 본인 Slack 워크스페이스로 갑니다(파일 내용·차이 전체는 보내지 않고, 토큰·키 모양의 글은 가립니다). Slack 토큰은 이 컴퓨터의 본인만 읽는 파일에 저장합니다.
 - 로그인 정보(토큰·키체인)를 읽거나 보내지 않습니다. 로그인은 공식 프로그램이 직접 처리합니다.
 - 계정 정보와 대화 기록은 홈 폴더의 `.agent-accounts`에 저장됩니다.
 - 여러 계정 기능은 **본인이 가진 계정**을 한 창에서 고르기 위한 것입니다. 한도를 피하려고 계정을 여러 개 만드는 것은 각 서비스의 약관에 어긋날 수 있습니다. 공개판은 한도에 닿아도 자동으로 계정을 바꾸지 않습니다.
@@ -107,7 +109,7 @@ Beta. Free, runs only on your own computer. A Windows preview is also available 
 
 **First 10 minutes:** add an account (person icon) → add a project (**+ Add** or drag a folder in) → **+ New chat**, pick where and which account → open your dev server in the preview (type a port such as `3000`) → for parallel work choose **"in a new workspace"** and **"Account with most room (auto)"** → when a workspace is **Ready to merge**, click **Review and merge** to see commits, diffs and likely conflicts, ask the other AI for a **cross-review**, then merge. Use **⊞** to watch 2–4 chats side by side and **Compare** to view two previews side by side.
 
-**Privacy:** no ChronoDesk server; nothing about your usage is sent anywhere except checking this repository for new versions (can be turned off). ChronoDesk never reads or sends your sign-in tokens. Data lives in `~/.agent-accounts`. Use only accounts you own and follow each service's terms; the public build never switches accounts automatically. Claude is a trademark of Anthropic; Codex and ChatGPT are trademarks of OpenAI; ChronoDesk is an independent tool not affiliated with either.
+**Privacy:** no ChronoDesk server; nothing about your usage is sent anywhere except checking this repository for new versions (can be turned off). The optional Slack integration (build 45 and later) is off by default; once you turn it on, task text, progress, permission requests, end summaries and changed file names go to your own Slack workspace through a Slack app you create. ChronoDesk never reads or sends your sign-in tokens. Data lives in `~/.agent-accounts`. Use only accounts you own and follow each service's terms; the public build never switches accounts automatically. Claude is a trademark of Anthropic; Codex and ChatGPT are trademarks of OpenAI; ChronoDesk is an independent tool not affiliated with either.
 
 **Windows (preview):** download `ChronoDesk-0.1.0-<build>-win-x64.zip` from the **Windows preview** pre-release under [Releases](https://github.com/JakeLim17/ChronoDesk-releases/releases) (Windows 10/11 x64, unsigned). Install Claude Code (`irm https://claude.ai/install.ps1 | iex`) and/or Codex CLI in PowerShell, sign in once by running `claude` or `codex`, then unzip and run `ChronoDesk.exe` (SmartScreen: "More info" → "Run anyway"). Connecting to Claude and Codex has been confirmed on Windows; other features are still being tested. No auto-update; Mac-only features such as the iOS simulator are unavailable. If something fails, please attach the **Connection check** output from the Accounts screen to an Issue.
 
