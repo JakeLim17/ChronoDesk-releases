@@ -268,6 +268,7 @@ footer .w{border-top:1px solid var(--faint);padding-top:22px}
             <li>일을 나눠 동시에 맡기기<span>작업 공간으로 나누고, 같은 파일을 고치면 미리 경고합니다.</span></li>
             <li>다른 AI에게 검토시키기<span>합치기 전에 읽기 전용으로 교차 검토합니다.</span></li>
             <li>화면까지 한 창에서 확인<span>웹 미리 보기와 iOS 시뮬레이터 화면, AI가 직접 눌러 보기.</span></li>
+            <li>정한 시각에 시키고, 잘못되면 되돌리기<span>예약 작업은 허용이 필요하면 멈추고 기다립니다. 보낸 말 앞으로 파일과 대화를 되돌립니다.</span></li>
             <li>밖에서 Slack으로 시키기<span>봇에게 할 일을 보내고, 허용 요청에 버튼으로 답합니다.</span></li>
             <li>내 컴퓨터 안에서만 동작<span>자체 서버가 없고 사용 기록을 보내지 않습니다.</span></li>
           </ul>
@@ -313,7 +314,7 @@ footer .w{border-top:1px solid var(--faint);padding-top:22px}
       <p class="over">묻고 답하기</p>
       <h2>받기 전에 궁금한 것.</h2>
       <div class="qa">
-        <details><summary>제 코드나 대화가 어디로 보내지나요?</summary><p>ChronoDesk에는 자체 서버가 없고 사용 기록을 보내지 않습니다. 대화는 공식 Claude Code와 Codex 프로그램이 각 회사와 직접 주고받습니다. ChronoDesk가 바깥에 묻는 것은 새 버전이 있는지뿐이고, 설정에서 끌 수 있습니다. Slack 연동을 직접 켠 경우에만 할 일과 진행 상황, 끝 요약, 바뀐 파일 이름이 본인 Slack으로 갑니다.</p></details>
+        <details><summary>제 코드나 대화가 어디로 보내지나요?</summary><p>ChronoDesk에는 자체 서버가 없고 사용 기록을 보내지 않습니다. 대화는 공식 Claude Code와 Codex 프로그램이 각 회사와 직접 주고받습니다. ChronoDesk가 스스로 바깥에 묻는 것은 새 버전이 있는지뿐이고, 설정에서 끌 수 있습니다. 클라우드에 맡기기, PR, 커넥터처럼 직접 누른 기능은 해당 서비스와 통신합니다. Slack 연동을 직접 켠 경우에만 할 일과 진행 상황, 끝 요약, 바뀐 파일 이름이 본인 Slack으로 갑니다.</p></details>
         <details><summary>로그인 정보를 ChronoDesk가 읽나요?</summary><p>읽지 않습니다. 로그인은 공식 프로그램이 직접 처리하고, ChronoDesk는 그 프로그램을 실행할 뿐입니다.</p></details>
         <details><summary>계정을 여러 개 쓰면 한도를 넘겨 쓸 수 있나요?</summary><p>아닙니다. 여러 계정 기능은 본인 계정(예: 회사용과 개인용)을 한 창에서 고르기 위한 것입니다. 한도에 닿아도 계정을 자동으로 바꾸지 않습니다. 각 서비스의 약관은 본인이 지켜야 합니다.</p></details>
         <details><summary>Anthropic이나 OpenAI가 만든 앱인가요?</summary><p>아닙니다. Claude는 Anthropic, Codex는 OpenAI의 상표이며 ChronoDesk는 두 회사와 관계없는 개인 도구입니다.</p></details>
@@ -327,7 +328,7 @@ footer .w{border-top:1px solid var(--faint);padding-top:22px}
       <p class="over">English</p>
       <h2>Claude Code and Codex.<br><span>One window is enough.</span></h2>
       <p>ChronoDesk is a desktop workbench for people who use Claude Code and Codex side by side. See usage for every account at the top of the window, split a repo into parallel git-worktree workspaces, and let the other AI review a change read-only before you merge. With the optional Slack integration you can send it tasks from your phone and approve requests with a button.</p>
-      <p>It runs locally, with no server of its own and no telemetry. It does not switch accounts for you when you hit a limit. Free beta for Apple silicon Macs, with a Windows preview. Not affiliated with Anthropic or OpenAI.</p>
+      <p>It runs locally, with no server of its own and no telemetry. You can schedule tasks and rewind files and chat to an earlier message. It does not switch accounts for you when you hit a limit. Free beta for Apple silicon Macs, with a Windows preview. Not affiliated with Anthropic or OpenAI.</p>
       <p style="margin-top:32px"><a class="go" href="https://github.com/JakeLim17/ChronoDesk-releases/releases/latest">Download for Mac</a></p>
     </div>
   </section>
